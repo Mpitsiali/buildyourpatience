@@ -71,6 +71,16 @@ class BaseAnimation {
     }
 
     /**
+     * Read the animation container's background colour (follows light/dark theme)
+     * @returns {number[]} [r, g, b] in 0..1
+     */
+    readContainerBackground(fallback = [0.91, 0.91, 0.86]) {
+        const container = document.querySelector('.animation-container');
+        const match = container && getComputedStyle(container).backgroundColor.match(/\d+(\.\d+)?/g);
+        return match ? match.slice(0, 3).map(v => parseFloat(v) / 255) : fallback;
+    }
+
+    /**
      * Utility: Generate random number between min and max
      */
     random(min, max) {

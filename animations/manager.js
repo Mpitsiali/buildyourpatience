@@ -117,9 +117,9 @@ class AnimationManager {
         const rect = this.canvas.getBoundingClientRect();
         const dpr = window.devicePixelRatio || 1;
 
-        // Set internal canvas size to match display size (with fallback)
-        this.canvas.width = rect.width || 600;
-        this.canvas.height = rect.height || 300;
+        // Internal size matches display size at device resolution (sharp on retina)
+        this.canvas.width = Math.round((rect.width || 600) * dpr);
+        this.canvas.height = Math.round((rect.height || 300) * dpr);
 
         // Re-render current animation with new size
         if (this.currentAnimation) {

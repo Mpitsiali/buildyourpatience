@@ -288,12 +288,6 @@ class HourglassAnimation extends BaseAnimation {
         }
     }
 
-    readBackground() {
-        const container = document.querySelector('.animation-container');
-        const match = container && getComputedStyle(container).backgroundColor.match(/\d+(\.\d+)?/g);
-        if (match) this.bg = match.slice(0, 3).map(v => parseFloat(v) / 255);
-    }
-
     render() {
         if (!this.initialized) this.init();
         this.clearCanvas();
@@ -301,7 +295,7 @@ class HourglassAnimation extends BaseAnimation {
 
         const now = performance.now();
         const p = this.progress;
-        if (this.frame++ % 10 === 0) this.readBackground();
+        if (this.frame++ % 10 === 0) this.bg = this.readContainerBackground(this.bg);
 
         const topLevel = p >= 1 ? HG.YC : this.levelFor(this.top, this.sandVolume * (1 - p));
         const botLevel = this.levelFor(this.bottom, this.sandVolume * p * 0.8);

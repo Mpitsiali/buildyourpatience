@@ -284,12 +284,6 @@ class CandleAnimation extends BaseAnimation {
         }
     }
 
-    readBackground() {
-        const container = document.querySelector('.animation-container');
-        const match = container && getComputedStyle(container).backgroundColor.match(/\d+(\.\d+)?/g);
-        if (match) this.bg = match.slice(0, 3).map(v => parseFloat(v) / 255);
-    }
-
     render() {
         if (!this.initialized) this.init();
         this.clearCanvas();
@@ -305,7 +299,7 @@ class CandleAnimation extends BaseAnimation {
         this.lit += (target - this.lit) * Math.min(1, dt * speed);
 
         // Theme can change at any time; follow the container's background
-        if (this.frame++ % 10 === 0) this.readBackground();
+        if (this.frame++ % 10 === 0) this.bg = this.readContainerBackground(this.bg);
 
         const { width, height } = this.layer.resize();
         this.layer.set2f('uRes', width, height);
