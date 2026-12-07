@@ -44,5 +44,5 @@ Branch: `feat/animations-v2`
 - [x] Committed (tweaks can follow later)
 
 ## Release
-- [ ] Merge to `master`
-- [ ] Enable GitHub Pages (serve from `master`, root)
+- [x] Merge to `master` (fast-forward)
+- [x] GitHub Pages serves `master` root: https://mpitsiali.github.io/buildyourpatience/
