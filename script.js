@@ -24,12 +24,12 @@ function initializeAnimation() {
     try {
         animationManager = new AnimationManager('animationCanvas');
         animationManager.registerAnimation('grass', GrassAnimation);
-        animationManager.registerAnimation('hourglass-v2', HourglassV2Animation);
+        animationManager.registerAnimation('hourglass', HourglassAnimation);
         animationManager.registerAnimation('candle', CandleAnimation);
 
         // Set default animation based on active button
         const activeAnimBtn = document.querySelector('.animation-btn.active');
-        const defaultAnimation = activeAnimBtn ? activeAnimBtn.dataset.animation : 'hourglass-v2';
+        const defaultAnimation = activeAnimBtn ? activeAnimBtn.dataset.animation : 'hourglass';
         animationManager.setAnimation(defaultAnimation);
 
         // Start with 0 progress
@@ -91,7 +91,7 @@ animationBtns.forEach(btn => {
 
         // Map animation types to display names
         const animationNames = {
-            'hourglass-v2': 'HOURGLASS',
+            'hourglass': 'HOURGLASS',
             'grass': 'GRASS',
             'candle': 'CANDLE'
         };

@@ -23,12 +23,17 @@ Branch: `feat/animations-v2`
 - [x] Light/dark mode: follows the container background; in dark mode the flame lights the scene
 - [x] Committed (tweaks can follow later)
 
-## Hourglass (WebGL shader) – in progress
-- [ ] Sand follows the glass shape (cone pile on top, mound below)
-- [ ] Stream thins and stops as sand runs out
-- [ ] Glass with refraction and highlights, wooden frame
+## Hourglass (WebGL shader) – done
+- [x] Rebuilt as `animations/hourglass.js` (replaces `hourglass-v2.js`; animation key is now `hourglass`)
+- [x] Sand levels computed from the real glass volume (∫ r² dy), so draining and filling look right for the shape
+- [x] Funnel dip in the top sand, cone mound under the stream
+- [x] Stream falls in when counting starts, breaks up in the last 5%, and its tail falls out at 100%
+- [x] Grains bounce where the stream lands
+- [x] Glass with rim lines, edge brightening and highlights; turned wooden posts, collars and bevelled plates with grain
+- [x] Light/dark mode
+- [x] Committed (tweaks can follow later)
 
-## Grass – not started
+## Grass (Canvas 2D) – in progress
 - [ ] Tapered blades, depth layers, settled (non-flickering) soil
 - [ ] Light that shifts over the session
 
