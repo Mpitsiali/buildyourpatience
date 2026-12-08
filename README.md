@@ -416,7 +416,6 @@ SOFTWARE.
 
 ### Version 2.0 (Future)
 - [ ] Browser extension (Chrome, Firefox)
-- [ ] Premium animation packs
 - [ ] API for third-party integration
 - [ ] Multi-language support
 
@@ -440,7 +439,6 @@ SOFTWARE.
 
 - **Issues:** [GitHub Issues](https://github.com/Mpitsiali/buildyourpatience/issues)
 - **Discussions:** [GitHub Discussions](https://github.com/Mpitsiali/buildyourpatience/discussions)
-- **Email:** support@buildyourpatience.com (if monetized)
 
 ---
 
