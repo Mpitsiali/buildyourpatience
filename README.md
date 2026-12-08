@@ -144,7 +144,6 @@ buildyourpatience/
 │
 ├── ANIMATIONS_PLAN.md     # Animation work tracker
 ├── CLAUDE.md              # Developer documentation for AI assistance
-├── MONETIZATION.md        # Monetization strategy guide
 └── README.md              # This file
 ```
 
@@ -421,8 +420,6 @@ SOFTWARE.
 - [ ] API for third-party integration
 - [ ] Multi-language support
 
-See `MONETIZATION.md` for detailed future plans.
-
 ---
 
 ## 🙏 Acknowledgments
@@ -450,7 +447,6 @@ See `MONETIZATION.md` for detailed future plans.
 ## 📚 Further Reading
 
 - `CLAUDE.md` - Detailed developer documentation
-- `MONETIZATION.md` - Monetization strategies and business plan
 - `animations/` - Source code for each animation
 
 ---
